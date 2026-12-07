@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the deep elephant step-selection radial-drift diagnostics, ring-mean-centered projection operator, or replication tables."
+type: software
+title: "Diagnosing radial drift and preserving ring probability in deep elephant step selection: replication package"
+authors:
+  - family-names: Wang
+    given-names: Chenchen
+    orcid: "https://orcid.org/0009-0005-4884-3861"
+    email: "wangchengzhi22@mails.ucas.ac.cn"
+version: "1.0.0"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/chengqing198-lang/deep-elephant-radial-drift-replication"
