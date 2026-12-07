@@ -1,0 +1,18 @@
+scope,measure,value,unit
+All cohorts,retained_fixes,3516967,fixes
+All cohorts,hourly_steps,1779421,steps
+All cohorts,estimable_tests,1928,tests
+storm,estimable,187,tests
+storm,global_BH_below_0p05,0,tests
+quake,estimable,1570,tests
+quake,global_BH_below_0p05,2,tests
+eclipse,estimable,12,tests
+eclipse,global_BH_below_0p05,0,tests
+lunar,estimable,159,tests
+lunar,global_BH_below_0p05,6,tests
+2024-05-10,peak_Kp,9.0,Kp
+"Kudu, night, Moon below horizon",effect,-20.549108868243884,m/h per unit illumination
+"Kudu, night, Moon below horizon",q_global,0.006426666666667,adjusted probability
+"Bushbuck, post-quake 6–48 h",raw_speed_difference,-13.62653246092182,m/h
+"Bushbuck, post-quake 6–48 h",animal_block_q,0.033621651785714,adjusted probability
+"Bushbuck, post-quake 6–48 h",synchronous_date_q,0.911764705882353,adjusted probability

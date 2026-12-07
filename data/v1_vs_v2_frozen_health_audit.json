@@ -1,0 +1,62 @@
+{
+  "fold": 0,
+  "seed": 20261101,
+  "source_rows": [
+    69422,
+    69434,
+    69466,
+    69498,
+    69504,
+    69506,
+    69587,
+    69609,
+    269746,
+    269783
+  ],
+  "gradient_updates": 0,
+  "precision": "CUDA bfloat16 autocast",
+  "quantile_method": "linear, pooled origin-cell values",
+  "v1": {
+    "checkpoint": {
+      "name": "best.pt",
+      "bytes": 1294027,
+      "sha256": "9402a4b44f9f4563cad391bc63ecbafc02930e5d54dbfb48d5c4973aabeecbcb"
+    },
+    "run_id": "c38a71c6b1323210c5acb1a9f35bec5c0ab6dded691a6f294b717f3b7d0406c3",
+    "arm": "A3_ANIMAL_GLOBAL__WX3_WEATHER_QUERY_RadialSafe",
+    "residual_health": {
+      "within_ring_std": 0.0,
+      "max_abs_logit_diff": 0.0,
+      "saturation_frac": 1.0,
+      "max_ring_mass_err": 0.0
+    },
+    "pre_cap_delta": {
+      "min": 97.03311157226562,
+      "max": 502.1636962890625,
+      "quantiles": {
+        "0": 97.03311157226562,
+        "0.01": 152.11558532714844,
+        "0.05": 165.0224151611328,
+        "0.25": 184.04092407226562,
+        "0.5": 207.03794860839844,
+        "0.75": 238.06747436523438,
+        "0.95": 296.03125,
+        "0.99": 394.1268310546875,
+        "1": 502.1636962890625
+      }
+    }
+  },
+  "v2": {
+    "checkpoint": {
+      "name": "best.pt",
+      "bytes": 1294859,
+      "sha256": "c5f209f2a599dee59282c11484a24abc33bcf5d585bb0ddcf911bd458de13d17"
+    },
+    "residual_health": {
+      "within_ring_std": 0.8744633793830872,
+      "max_abs_logit_diff": 3.4360084533691406,
+      "saturation_frac": 0.0,
+      "max_ring_mass_err": 3.0349636193083285e-08
+    }
+  }
+}

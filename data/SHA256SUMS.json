@@ -1,0 +1,16 @@
+{
+  "data/canonical_master_metrics.json": "eb20f73842a3ad38a535c2a9877807afac13c368f08eb9b514a5702ef097f75f",
+  "data/reference_records.json": "8477457768334951d24b95d99fb9663ab137a3eec68c3c2e9dc410ad1347b0e8",
+  "data/table1_gorongosa_72h_corridors_hii.csv": "970fadfffa1aa2d1a49b19f07672f7a8efb2b89d71d49889fbcf509b967da645",
+  "data/table2_cross_species_radial_swap.csv": "f5c912239d3062c2cafd8e8d9766e65955e068206fece525ffedab8d0a212e64",
+  "data/table3_astrogeophysical_multiplicity.csv": "d664fbf92589b0db9820d7ef54dcaa07f12366703dce1fab75e737e4fe0f9b80",
+  "data/tableS3_habitat_nll_decomposition.csv": "d373d31dde17c82d9f2c2668647f11a78e9b79c8be7e30b72d2efda329771e63",
+  "data/tableS6_open_manifold_scope_boundary.csv": "f0115759b1b9c0b198cbef00aba7bb111748aa39cb9dce2d68ad6b4605cd016a",
+  "data/v1_vs_v2_frozen_health_audit.json": "5a301200e19ac1fffd4134d49efd4a437db6bfb2400aad709cf2b390a10c478a",
+  "figures/Fig1_Ruaha_Radial_Drift_and_Residual_Health.pdf": "fb210f3f4cbdcf004ecd8f5ed3172708111fa99641dc65727d883b1dd2c016f9",
+  "figures/Fig1_Ruaha_Radial_Drift_and_Residual_Health.png": "26d5ac23392bad1a68c92fdd6715831a6b1826b8cf5b312427995d2ec290d6af",
+  "figures/Fig2_Gorongosa_Corridors_and_HII_Exposure.pdf": "3b4b86dbd9d300d7342fa1fb770ddd190666468afe9f43c2576241b4385f865b",
+  "figures/Fig2_Gorongosa_Corridors_and_HII_Exposure.png": "5346bec61797d8846c441e19ee952e6f6b05e8caf2af5c3723e1cc55c8cd4602",
+  "figures/Fig3_CrossSpecies_PriorSwap_and_Cyclone_Idai.pdf": "c2703f3139c002dcbb8ca39c12bffdcc150dcbfadd4e98ca32217494840e76a8",
+  "figures/Fig3_CrossSpecies_PriorSwap_and_Cyclone_Idai.png": "cdca30b136325b82053494286dd5f55dd26aab01879193f44a34f508665e6149"
+}
